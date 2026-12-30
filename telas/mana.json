@@ -2,10 +2,11 @@
  "nome": "Panificadora Maná",
  "videos": [
   {
-   "src": "videos/mana-filme.mp4",
-   "versao": "1",
+   "src": "videos/supermercado.mp4",
+   "versao": "1798335231",
    "som": false
   }
  ],
- "recado": ""
+ "recado": "Bom dia! Tem pão quentinho.",
+ "agora": "1798653417482"
 }
